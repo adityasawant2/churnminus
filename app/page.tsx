@@ -119,9 +119,9 @@ export default function HomePage() {
                       <SelectValue placeholder="Select budget" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="50-75">$50–$75</SelectItem>
-                      <SelectItem value="100-200">$100–$200</SelectItem>
-                      <SelectItem value="200+">$200+</SelectItem>
+                      <SelectItem value="50-75">10–20 dollar</SelectItem>
+                      <SelectItem value="100-200">20–30 dollar</SelectItem>
+                      <SelectItem value="200+">30+ dollar</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
