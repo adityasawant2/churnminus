@@ -474,6 +474,21 @@ export default function HomePage() {
               </div>
             ))}
           </div>
+
+          {/* Pricing CTA: Free Demo and Consultation */}
+          <div className="mt-10 sm:mt-12 max-w-4xl mx-auto">
+            <div className="relative rounded-2xl border border-slate-700/80 bg-gradient-to-b from-slate-800/70 to-slate-900/70 p-6 sm:p-10 text-center shadow-lg">
+              <h3 className="text-2xl sm:text-3xl font-bold text-white">Contact Us to Book a Free Demo and Consultation</h3>
+              <p className="text-slate-300 mt-3 max-w-2xl mx-auto">
+                Not sure which plan fits your needs? Talk to us and we’ll recommend the best setup for your goals.
+              </p>
+              <div className="mt-6">
+                <Button className="bg-primary hover:bg-primary/90 text-white px-6 sm:px-8 py-4 text-base sm:text-lg" onClick={openLead}>
+                  Book Free Demo & Consultation
+                </Button>
+              </div>
+            </div>
+          </div>
         </div>
       </section>
 
