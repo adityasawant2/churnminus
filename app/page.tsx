@@ -119,9 +119,9 @@ export default function HomePage() {
                       <SelectValue placeholder="Select budget" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="50-75">10–20 dollar</SelectItem>
-                      <SelectItem value="100-200">20–30 dollar</SelectItem>
-                      <SelectItem value="200+">30+ dollar</SelectItem>
+                      <SelectItem value="50-75">10–20 dollars</SelectItem>
+                      <SelectItem value="100-200">20–30 dollars</SelectItem>
+                      <SelectItem value="200+">30+ dollars</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -199,7 +199,7 @@ export default function HomePage() {
                 </h1>
                 <p className="text-lg text-muted-foreground leading-relaxed text-pretty">
                   We create SaaS newsletters that educate, engage, and build trust — keeping customers loyal and
-                  incresing conversion and retention by 40%.
+                  increasing conversions and retention by 40%.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
@@ -430,6 +430,7 @@ export default function HomePage() {
                 features: [
                   "Everything in Content + Design",
                   "Setup & management directly in your CRM (HubSpot, Mailchimp, Customer.io, etc.)",
+                  "Email list building",
                   "Automated scheduling & audience segmentation",
                   "A/B testing for subject lines, designs & content variations",
                   "Engagement tracking (opens, clicks, retention metrics)",
@@ -450,11 +451,7 @@ export default function HomePage() {
 
                 <div className="mb-6">
                   <h3 className="text-2xl font-bold text-white mb-2 text-center">{plan.name}</h3>
-                  <div className="flex items-end justify-center gap-2 mb-2">
-                    <span className="text-4xl font-extrabold text-white">{plan.price}</span>
-                    <span className="text-slate-400">{plan.period}</span>
-                  </div>
-                  <p className="text-slate-300 text-center">{plan.description}</p>
+                  <p className="text-slate-300 text-center mt-2">{plan.description}</p>
                 </div>
 
                 <ul className="space-y-3 mb-8">

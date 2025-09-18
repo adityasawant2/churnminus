@@ -27,10 +27,9 @@ export function FounderStory() {
                 Built to earn trust, not just clicks
               </h2>
               <p className="text-lg text-muted-foreground leading-relaxed">
-              I started ChurnMinus after seeing great SaaS products lose customers—not for lack of features, but for lack of trust.
-               Newsletters became the bridge: a consistent, value-first way to educate, empathize, and build genuine relationships at scale
-              .Has working experience in Both Saas Case Study Ghostwriting and Software Engineering so i have the both a
-              developer mindset and copywriting skills to create newsletters that not only educate but also build trust.
+              I started ChurnMinus after seeing great SaaS products lose customers — not for lack of features, but for lack of trust.
+              Newsletters became the bridge: a consistent, value-first way to educate, empathize, and build genuine relationships at scale.
+              With experience in SaaS case study ghostwriting and software engineering, I bring both a developer mindset and strong copywriting skills to create newsletters that not only educate but also build trust.
               </p>
               <div className="pt-2">
                 <div className="text-foreground font-semibold">Aditya Sawant</div>
