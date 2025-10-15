@@ -4,26 +4,26 @@ export function AIvsHuman() {
   const advantages = [
     {
       icon: Brain,
-      title: "Deep Customer Insight",
-      description: "Through research & strategy, we understand your SaaS customers better than AI can.",
+      title: "Account-Level Research",
+      description: "Prospect research and segment narratives guide AI so it stays relevant.",
       gradient: "from-blue-500 to-cyan-500",
     },
     {
       icon: Heart,
-      title: "Trust Building",
-      description: "AI generates text; we create genuine connection and loyalty.",
+      title: "Human-in-the-Loop QA",
+      description: "We review messaging and replies for brand, tone, and compliance.",
       gradient: "from-pink-500 to-rose-500",
     },
     {
       icon: TrendingUp,
-      title: "Industry Insight",
-      description: "We bring SaaS trend knowledge, psychology, and positioning.",
+      title: "Deliverability Discipline",
+      description: "Warmup, rotation, throttling, and monitoring to scale safely.",
       gradient: "from-green-500 to-emerald-500",
     },
     {
       icon: Target,
       title: "Brand Alignment",
-      description: "Every newsletter matches your brand's voice and values.",
+      description: "Messaging tuned to your positioning and ICP pains, not generic scripts.",
       gradient: "from-purple-500 to-violet-500",
     },
   ]
@@ -34,10 +34,10 @@ export function AIvsHuman() {
         <div className="text-center space-y-6 mb-16">
           <div className="flex items-center justify-center gap-3 mb-4">
             <Sparkles className="h-8 w-8 text-orange-500" />
-            <h3 className="text-4xl font-bold text-white">AI Writes Emails. We Build Relationships.</h3>
+            <h3 className="text-4xl font-bold text-white">AI Sends Messages. We Create Pipeline.</h3>
           </div>
           <p className="text-xl text-slate-200 max-w-3xl mx-auto leading-relaxed">
-            Why AI can't replace the human touch in newsletter creation
+            Raw AI is noisy. Our systems blend automation with strategy to book meetings.
           </p>
         </div>
 

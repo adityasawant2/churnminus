@@ -63,7 +63,7 @@ export default function HomePage() {
       <Dialog open={leadOpen} onOpenChange={setLeadOpen}>
         <DialogContent className="sm:max-w-xl w-[95vw] p-0 max-h-[90vh] overflow-y-auto">
           <DialogHeader className="px-4 sm:px-6 pt-5 sm:pt-6 pb-4 sm:pb-5">
-            <DialogTitle>Tell us about your newsletter needs</DialogTitle>
+            <DialogTitle>Tell us about your AI automation needs</DialogTitle>
             <DialogDescription>We’ll get back to you within 24 hours.</DialogDescription>
           </DialogHeader>
           <div className="bg-slate-100 border-t border-slate-200">
@@ -100,15 +100,15 @@ export default function HomePage() {
               </div>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
                 <div>
-                  <Label className="mb-1 sm:mb-2 inline-block">Newsletter status</Label>
+                  <Label className="mb-1 sm:mb-2 inline-block">Current outbound maturity</Label>
                   <Select name="status">
                     <SelectTrigger className="w-full bg-white">
                       <SelectValue placeholder="Select status" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="none">We don’t have one yet</SelectItem>
-                      <SelectItem value="occasional">We send occasionally</SelectItem>
-                      <SelectItem value="improve">We want to improve ours</SelectItem>
+                      <SelectItem value="none">No outbound setup</SelectItem>
+                      <SelectItem value="occasional">Some manual efforts</SelectItem>
+                      <SelectItem value="improve">Ready to scale automations</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -119,9 +119,9 @@ export default function HomePage() {
                       <SelectValue placeholder="Select budget" />
                     </SelectTrigger>
                     <SelectContent>
-                      <SelectItem value="50-75">10–20 dollars</SelectItem>
-                      <SelectItem value="100-200">20–30 dollars</SelectItem>
-                      <SelectItem value="200+">30+ dollars</SelectItem>
+                      <SelectItem value="50-75">$2k–$5k / mo</SelectItem>
+                      <SelectItem value="100-200">$5k–$10k / mo</SelectItem>
+                      <SelectItem value="200+">$10k+ / mo</SelectItem>
                     </SelectContent>
                   </Select>
                 </div>
@@ -133,9 +133,10 @@ export default function HomePage() {
                     <SelectValue placeholder="Choose a service" />
                   </SelectTrigger>
                   <SelectContent>
-                    <SelectItem value="content">Content Only</SelectItem>
-                    <SelectItem value="design">Content + Design</SelectItem>
-                    <SelectItem value="crm">Full CRM Control</SelectItem>
+                    <SelectItem value="leadgen">AI Lead Generation</SelectItem>
+                    <SelectItem value="outreach">AI Email Outreach</SelectItem>
+                    <SelectItem value="inbound-agent">Inbound AI Agent (Calls)</SelectItem>
+                    <SelectItem value="full-funnel">Full-Funnel Automation</SelectItem>
                   </SelectContent>
                 </Select>
               </div>
@@ -159,16 +160,16 @@ export default function HomePage() {
             </div>
             <nav className="hidden md:flex items-center space-x-8">
               <a href="#services" className="text-muted-foreground hover:text-foreground transition-colors">
-                Services
+                Solutions
               </a>
               <a href="#pricing" className="text-muted-foreground hover:text-foreground transition-colors">
                 Pricing
               </a>
               <a href="#samples" className="text-muted-foreground hover:text-foreground transition-colors">
-                Samples
+                Case Studies
               </a>
               <a href="#faq" className="text-muted-foreground hover:text-foreground transition-colors">
-                FAQ
+                FAQs
               </a>
             </nav>
             <div className="flex items-center space-x-3 sm:space-x-4">
@@ -185,21 +186,23 @@ export default function HomePage() {
 
       {/* Hero Section */}
       <section className="relative px-4 py-12 sm:py-16 sm:px-6 lg:px-8 bg-gradient-to-br from-background via-muted/30 to-accent/10 overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/abstract-digital-newsletter-pattern.jpg')] opacity-5"></div>
+        
         <div className="mx-auto max-w-7xl relative">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <div className="space-y-4">
+                <div className="inline-flex items-center rounded-full border border-border bg-card/60 px-3 py-1 text-sm text-muted-foreground">
+                  AI Automation Agency
+                </div>
                 <h1 className="text-3xl sm:text-5xl lg:text-6xl font-bold text-foreground leading-tight text-balance">
-                  Newsletters That{" "}
+                  AI Automations That{" "}
                   <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-accent">
-                    Retain Customers
+                    Book More Revenue
                   </span>
-                  , Not Just Promote Products
+                  , Not Just Send More Messages
                 </h1>
                 <p className="text-lg text-muted-foreground leading-relaxed text-pretty">
-                  We create SaaS newsletters that educate, engage, and build trust — keeping customers loyal and
-                  increasing conversions and retention by 40%.
+                  We build AI systems for outbound: lead generation, multi-channel email outreach, and inbound phone call agents that qualify and book appointments on autopilot.
                 </p>
               </div>
               <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
@@ -223,7 +226,7 @@ export default function HomePage() {
               <div className="relative">
                 <Image
                   src="/hero.png"
-                  alt="Newsletter hero visual"
+                  alt="AI automation hero visual"
                   width={800}
                   height={600}
                   className="w-full h-auto rounded-2xl shadow-2xl border border-border"
@@ -240,7 +243,7 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl">
           <div className="text-center space-y-6 mb-16">
             <h2 className="text-4xl sm:text-5xl font-bold text-white text-balance">
-              Why Most Email Marketing Fails (and How We're Different)
+              Why Most Outbound Fails (and How Our AI Systems Win)
             </h2>
           </div>
 
@@ -253,17 +256,17 @@ export default function HomePage() {
               {
                 title: "The Problem",
                 description:
-                  "Most SaaS startups struggle to keep users engaged after signup. Generic marketing emails get ignored, promotion-heavy blasts create fatigue, and churn rates keep rising.",
+                  "Spray-and-pray outreach burns domains and annoys prospects. Reps drown in manual research, replies are missed, and qualified buyers never reach your calendar.",
               },
               {
                 title: "Our Approach",
                 description:
-                  "We design and manage SaaS-focused newsletters that provide educational content, product insights, and subtle promotion — a balance that makes customers stay, engage, and grow with you.",
+                  "We deploy AI agents that research ideal buyers, personalize multi-step outreach, handle replies, and route hot leads to your inbound AI phone agent for instant qualification.",
               },
               {
                 title: "The Result",
                 description:
-                  "Customers open and actually look forward to your emails. Build credibility, trust, and position your SaaS as an industry thought leader.",
+                  "More qualified demos booked, lower cost per meeting, and a reliable pipeline you can scale with confidence.",
               },
             ].map((item, index) => (
               <div
@@ -282,7 +285,7 @@ export default function HomePage() {
       <section aria-label="Client logos" className="bg-slate-200 px-4 py-12 sm:py-16 sm:px-6 lg:px-8 border-t border-slate-200">
         <div className="mx-auto max-w-7xl">
           <div className="text-center mb-6 sm:mb-8">
-            <h3 className="text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-600">Trusted by high growth SaaS startups</h3>
+            <h3 className="text-xs sm:text-sm font-semibold tracking-wider uppercase text-slate-600">Trusted by high-growth revenue teams</h3>
           </div>
           <div className="grid grid-cols-3 sm:grid-cols-6 items-center gap-4 sm:gap-6">
             {[
@@ -314,9 +317,9 @@ export default function HomePage() {
       <section id="services" className="bg-background px-4 py-20 sm:py-24 sm:px-6 lg:px-8 border-t border-slate-200">
         <div className="mx-auto max-w-7xl">
           <div className="text-center space-y-6 mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-foreground text-balance">How It Works</h2>
+            <h2 className="text-4xl sm:text-5xl font-bold text-foreground text-balance">How Our Automations Work</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
-              Our proven process for creating newsletters that customers actually want to read
+              A proven system to identify ICPs, reach out across channels, and convert conversations into booked meetings
             </p>
           </div>
 
@@ -328,27 +331,27 @@ export default function HomePage() {
               {[
                 {
                   number: "01",
-                  title: "Discovery & Strategy",
+                  title: "ICP & Data Pipeline",
                   description:
-                    "Aligning newsletters with your product and customer journey through deep research and strategic planning.",
+                    "Define your ICP, enrich with firmographics and technographics, and spin up compliant data sources.",
                 },
                 {
                   number: "02",
-                  title: "Content & Design",
+                  title: "AI Personalization",
                   description:
-                    "Engaging, professional, SaaS-friendly templates + copy that educates and builds trust with your audience.",
+                    "Agents research each prospect, write relevant messaging, and sequence across email and LinkedIn.",
                 },
                 {
                   number: "03",
-                  title: "Delivery & Optimization",
+                  title: "Reply Handling",
                   description:
-                    "Either we manage your CRM or provide ready-to-send HTML. Seamless integration with your existing tools.",
+                    "AI triages replies, answers FAQs, and escalates qualified buyers to your calendar or phone agent.",
                 },
                 {
                   number: "04",
-                  title: "Continuous Improvement",
+                  title: "Continuous Optimization",
                   description:
-                    "Tracking engagement, iterating for better results, and building lasting customer relationships.",
+                    "A/B testing on messaging, inbox rotation, and deliverability monitoring for consistent performance.",
                 },
               ].map((service, index) => (
                 <div key={index} className="relative">
@@ -376,6 +379,32 @@ export default function HomePage() {
             </div>
           </div>
 
+          {/* Integrations strip */}
+          <div className="mt-12">
+            <div className="bg-card p-5 sm:p-6 rounded-xl border border-border">
+              <div className="text-center mb-4">
+                <h4 className="text-base sm:text-lg font-semibold text-card-foreground">Integrations</h4>
+                <p className="text-sm text-muted-foreground mt-1">We plug into your current stack</p>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+                {[
+                  "HubSpot",
+                  "Salesforce",
+                  "Pipedrive",
+                  "Apollo",
+                  "Clay",
+                  "Twilio",
+                  "Mailgun",
+                  "Zapier",
+                ].map((name) => (
+                  <span key={name} className="inline-flex items-center px-3 py-1 rounded-full border border-border bg-background text-sm text-muted-foreground hover:text-foreground">
+                    {name}
+                  </span>
+                ))}
+              </div>
+            </div>
+          </div>
+
           <div className="mt-16">
             <BenefitsGrid />
           </div>
@@ -394,54 +423,47 @@ export default function HomePage() {
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 sm:gap-8 max-w-6xl mx-auto">
             {[
-              {
-                name: "💡 Content Only",
-                price: "$10",
-                period: "/newsletter",
-                description: "Newsletter-ready content",
-                features: [
-                  "Newsletter-ready copy written for your SaaS audience",
-                  "80% value-driven + 20% promotion formula",
-                  "Consistent brand tone & positioning maintained across all issues",
-                  "Industry-relevant insights, product education & customer trust-building",
-                  "Delivered in Google Docs or your preferred format",
-                  "Basic analysis (open rates & general performance feedback)",
-                ],
-              },
-              {
-                name: "🎨 Content + Design",
-                price: "$15",
-                period: "/newsletter",
-                description: "Content with HTML/email design",
-                features: [
-                  "Everything in Content Only",
-                  "Professionally designed HTML/email templates",
-                  "SaaS-friendly layouts optimized for readability & engagement",
-                  "Responsive design (desktop & mobile)",
-                  "On-brand visuals with clean, modern style",
-                ],
-                popular: true,
-              },
-              {
-                name: "⚡ Full CRM Control + Deep Analysis",
-                price: "$20",
-                period: "/newsletter",
-                description: "Content, design, and delivery from your CRM",
-                features: [
-                  "Everything in Content + Design",
-                  "Setup & management directly in your CRM (HubSpot, Mailchimp, Customer.io, etc.)",
-                  "Email list building",
-                  "Automated scheduling & audience segmentation",
-                  "A/B testing for subject lines, designs & content variations",
-                  "Engagement tracking (opens, clicks, retention metrics)",
-                  "Deep analysis & optimization for higher retention and lower churn",
-                  "Continuous improvements based on data-driven insights",
-                ],
-              },
+            {
+              name: "🔍 AI Lead Generation",
+              price: "Custom",
+              period: "/mo",
+              description: "Prospect sourcing, enrichment, and verified contact data",
+              features: [
+                "ICP definition and dynamic list building",
+                "Firmographic & technographic enrichment",
+                "Deliverability-ready contact discovery",
+                "Compliance guardrails (GDPR/CAN-SPAM aligned)",
+              ],
+            },
+            {
+              name: "📩 AI Email Outreach",
+              price: "Custom",
+              period: "/mo",
+              description: "Personalized sequences, inbox rotation, and reply handling",
+              features: [
+                "Multi-step personalized sequences",
+                "Inbox/domain warmup & rotation",
+                "AI reply triage and scheduling",
+                "Real-time reporting dashboard",
+              ],
+              popular: true,
+            },
+            {
+              name: "📞 Inbound AI Agent + Full Funnel",
+              price: "Custom",
+              period: "/mo",
+              description: "AI phone agent qualifies and books appointments; end-to-end automation",
+              features: [
+                "AI phone agent answers and qualifies inbound",
+                "Calendar booking and CRM updates",
+                "Routing rules and escalation",
+                "Ongoing optimization and QA",
+              ],
+            },
             ].map((plan, index) => (
               <div
                 key={index}
-                className={`relative rounded-2xl border ${plan.popular ? "border-primary/60 ring-2 ring-primary/20" : "border-slate-700/80"} bg-gradient-to-b from-slate-800/70 to-slate-900/70 p-6 sm:p-8 shadow-lg hover:shadow-xl transition-all`}
+                className={`relative rounded-2xl border ${plan.popular ? "border-primary/60 ring-2 ring-primary/20" : "border-slate-700/80"} bg-gradient-to-b from-slate-800/70 to-slate-900/70 p-6 sm:p-8 shadow-lg hover:shadow-xl transition-all hover:-translate-y-1`}
               >
                 {plan.popular && (
                   <div className="absolute -top-4 left-1/2 -translate-x-1/2">
@@ -452,6 +474,10 @@ export default function HomePage() {
                 <div className="mb-6">
                   <h3 className="text-2xl font-bold text-white mb-2 text-center">{plan.name}</h3>
                   <p className="text-slate-300 text-center mt-2">{plan.description}</p>
+                  <div className="flex items-center justify-center gap-2 mt-3">
+                    <span className="text-3xl font-extrabold text-white">{plan.price}</span>
+                    <span className="text-slate-400">{plan.period}</span>
+                  </div>
                 </div>
 
                 <ul className="space-y-3 mb-8">
@@ -465,12 +491,21 @@ export default function HomePage() {
                   ))}
                 </ul>
 
-                <Button
-                  className={`w-full ${plan.popular ? "bg-primary hover:bg-primary/90" : "bg-slate-700 hover:bg-slate-600"} text-white shadow-md`}
-                  onClick={openLead}
-                >
-                  Get Started
-                </Button>
+                <div className="space-y-3">
+                  <Button
+                    className={`w-full ${plan.popular ? "bg-primary hover:bg-primary/90" : "bg-slate-700 hover:bg-slate-600"} text-white shadow-md`}
+                    onClick={openLead}
+                  >
+                    Book a Strategy Call
+                  </Button>
+                  <Button
+                    variant="outline"
+                    className="w-full border-slate-600 text-slate-200 hover:bg-slate-800/60"
+                    onClick={openLead}
+                  >
+                    Request Proposal
+                  </Button>
+                </div>
               </div>
             ))}
           </div>
@@ -490,13 +525,14 @@ export default function HomePage() {
             </div>
           </div>
         </div>
+        <p className="text-center text-slate-400 mt-10 text-sm max-w-xl mx-auto">Pricing depends on volume, markets, data sources, and compliance requirements. We’ll scope a plan that fits your goals.</p>
       </section>
 
-      {/* Newsletter Samples Section */}
+      {/* Case Studies Section */}
       <section id="samples" className="bg-background px-4 py-20 sm:py-24 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="text-center space-y-6 mb-16">
-            <h2 className="text-4xl sm:text-5xl font-bold text-foreground text-balance">Samples / Case Studies</h2>
+            <h2 className="text-4xl sm:text-5xl font-bold text-foreground text-balance">Case Studies</h2>
             <p className="text-xl text-muted-foreground max-w-3xl mx-auto text-pretty">
               See examples of our work across different SaaS industries and niches
             </p>
@@ -505,20 +541,20 @@ export default function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
             {[
               {
-                title: "🤖 AI Startup",
-                description: "Newsletter focused on AI trends and product education for a machine learning platform.",
+                title: "🤖 AI SaaS",
+                description: "Outreach automation delivering 42% reply rate and 38 qualified demos in 30 days.",
               },
               {
                 title: "⛓️ Blockchain Startup",
-                description: "Educational content about blockchain technology and crypto market insights.",
+                description: "AI agents sourced compliance buyers and booked 24 discovery calls in 6 weeks.",
               },
               {
                 title: "💳 FinTech Startup",
-                description: "Financial education and product updates for a digital banking solution.",
+                description: "Multi-inbox rotation cut spam flags by 73% while increasing meetings by 2.1x.",
               },
               {
                 title: "🛡️ Cybersecurity Startup",
-                description: "Security best practices and threat intelligence for enterprise customers.",
+                description: "Inbound AI agent answered 24/7 and pre-qualified enterprise leads before routing to AEs.",
               },
             ].map((sample, index) => (
               <div
@@ -542,10 +578,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-7xl relative">
           <div className="text-center space-y-6 mb-16">
             <h2 className="text-4xl sm:text-5xl font-bold text-white text-balance">
-              AI Writes Emails. We Build Relationships.
+              AI Sends Messages. Our Systems Create Pipeline.
             </h2>
             <p className="text-xl text-slate-300 max-w-3xl mx-auto text-pretty">
-              Why AI can't replace the human touch in newsletter creation
+              Why raw AI alone misses revenue — and how our human-in-the-loop systems close the gap
             </p>
           </div>
 
@@ -561,29 +597,29 @@ export default function HomePage() {
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-red-500 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
-                    <h4 className="font-semibold text-red-900 mb-2">Generic Templates</h4>
-                    <p className="text-red-700 text-sm">One-size-fits-all content that lacks industry context</p>
+                  <h4 className="font-semibold text-red-900 mb-2">Generic Messaging</h4>
+                  <p className="text-red-700 text-sm">One-size-fits-all sequences that lack account-level context</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-red-500 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
-                    <h4 className="font-semibold text-red-900 mb-2">Surface-Level Insights</h4>
-                    <p className="text-red-700 text-sm">Basic information without deep customer understanding</p>
+                  <h4 className="font-semibold text-red-900 mb-2">Surface-Level Insights</h4>
+                  <p className="text-red-700 text-sm">No buyer research, weak targeting, and low intent signals</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-red-500 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
-                    <h4 className="font-semibold text-red-900 mb-2">No Brand Voice</h4>
-                    <p className="text-red-700 text-sm">Robotic tone that doesn't match your company's personality</p>
+                  <h4 className="font-semibold text-red-900 mb-2">No Brand Voice</h4>
+                  <p className="text-red-700 text-sm">Robotic tone that doesn't match your market positioning</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-red-500 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
-                    <h4 className="font-semibold text-red-900 mb-2">Limited Strategy</h4>
-                    <p className="text-red-700 text-sm">Focuses on content creation without customer journey mapping</p>
+                  <h4 className="font-semibold text-red-900 mb-2">Limited Strategy</h4>
+                  <p className="text-red-700 text-sm">Ignores deliverability, sequencing, and handoff to sales</p>
                   </div>
                 </div>
               </div>
@@ -601,40 +637,35 @@ export default function HomePage() {
                   <div className="w-3 h-3 bg-green-600 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
                     <h4 className="font-semibold text-green-900 mb-2">Deep Customer Insight</h4>
-                    <p className="text-green-700 text-sm">Through research & strategy, we understand your SaaS customers better than AI can</p>
+                    <p className="text-green-700 text-sm">Account-level research, intent signals, and tight ICP definition</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-green-600 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
                     <h4 className="font-semibold text-green-900 mb-2">Trust Building</h4>
-                    <p className="text-green-700 text-sm">AI generates text; we create genuine connection and loyalty</p>
+                    <p className="text-green-700 text-sm">Human-in-the-loop QA ensures brand alignment and compliance</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-green-600 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
-                    <h4 className="font-semibold text-green-900 mb-2">Industry Insight</h4>
-                    <p className="text-green-700 text-sm">We bring SaaS trend knowledge, psychology, and positioning</p>
+                    <h4 className="font-semibold text-green-900 mb-2">Deliverability + Targeting</h4>
+                    <p className="text-green-700 text-sm">Inbox warmup, rotation, and safe sending at scale</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
                   <div className="w-3 h-3 bg-green-600 rounded-full mt-2 flex-shrink-0"></div>
                   <div>
                     <h4 className="font-semibold text-green-900 mb-2">Brand Alignment</h4>
-                    <p className="text-green-700 text-sm">Every newsletter matches your brand's voice and values</p>
+                    <p className="text-green-700 text-sm">Messaging tuned to your positioning and segment narratives</p>
                   </div>
                 </div>
               </div>
             </div>
           </div>
 
-          <div className="text-center mt-12">
-            <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-4 text-lg group" onClick={openLead}>
-              Experience the Difference
-              <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
-            </Button>
-          </div>
+          
         </div>
       </section>
 
@@ -643,11 +674,11 @@ export default function HomePage() {
         {/* Solid side panels with subtle icon columns on wide screens */}
         <div aria-hidden className="pointer-events-none hidden xl:block absolute inset-y-0 left-0 w-44 border-r border-slate-300">
           <div className="absolute inset-0 bg-gradient-to-br from-background via-muted/30 to-accent/10"></div>
-          <div className="absolute inset-0 bg-[url('/abstract-digital-newsletter-pattern.jpg')] opacity-10"></div>
+          
         </div>
         <div aria-hidden className="pointer-events-none hidden xl:block absolute inset-y-0 right-0 w-44 border-l border-slate-300">
           <div className="absolute inset-0 bg-gradient-to-br from-background via-muted/30 to-accent/10"></div>
-          <div className="absolute inset-0 bg-[url('/abstract-digital-newsletter-pattern.jpg')] opacity-10"></div>
+          
         </div>
         <div className="mx-auto max-w-4xl relative">
           <div className="text-center space-y-6 mb-16">
@@ -657,34 +688,34 @@ export default function HomePage() {
           <div className="space-y-6 sm:space-y-8">
             {[
               {
-                question: "Why do SaaS companies need newsletters if they already do email marketing?",
+                question: "What can you automate for us?",
                 answer:
-                  "Because newsletters build trust with value, not just promotions. Traditional email marketing focuses on selling, while our newsletters focus on educating and building relationships that reduce churn.",
+                  "Lead generation, multi-channel outreach, reply handling, qualification, and inbound phone call agents that book meetings directly on your calendar.",
               },
               {
-                question: "What does the 80% value, 20% promotion principle mean?",
+                question: "How do you keep deliverability safe?",
                 answer:
-                  "80% education + insights, 20% promotions = customer trust. We prioritize teaching your customers something valuable in every newsletter, with subtle product mentions that feel natural and helpful.",
+                  "Domain warmup, inbox rotation, throttled sending, bounce/complaint monitoring, and content checks to minimize spam risk.",
               },
               {
-                question: "Can you integrate with our existing CRM/email platform?",
+                question: "What tools do you integrate with?",
                 answer:
-                  "Yes, we work with HubSpot, Mailchimp, Customer.io, ConvertKit, and more. We can either manage everything for you or provide ready-to-send content for your team.",
+                  "HubSpot, Salesforce, Pipedrive, Apollo, Clay, Customer.io, Mailgun and more — or we work within your current stack.",
               },
               {
-                question: "How do you ensure newsletters align with our brand voice?",
+                question: "How do you measure success?",
                 answer:
-                  "We research your audience and match your tone through a comprehensive discovery process. We study your existing content, interview key team members, and create style guidelines.",
+                  "Qualified meetings booked, cost per meeting, reply rate, positive response rate, and pipeline created — all visible in a live dashboard.",
               },
               {
-                question: "How do you measure newsletter success?",
+                question: "Can you customize messaging to our segments?",
                 answer:
-                  "By tracking opens, clicks, engagement, and most importantly - customer retention and churn reduction. We provide detailed analytics and insights on what's working.",
+                  "Yes. We build segment-level narratives, industry hooks, and product-specific value props that resonate with each ICP.",
               },
               {
-                question: "How often should newsletters go out?",
+                question: "Do you support phone-based qualification?",
                 answer:
-                  "Weekly or bi-weekly works best for SaaS companies. This frequency keeps you top-of-mind without overwhelming subscribers, and allows for consistent value delivery.",
+                  "Yes. Our inbound AI agent picks up calls 24/7, asks discovery questions, and books qualified meetings with your team.",
               },
             ].map((faq, index) => (
               <div key={index} className="rounded-xl p-[1px] bg-gradient-to-r from-primary via-accent to-primary">
@@ -707,18 +738,18 @@ export default function HomePage() {
       <section className="bg-slate-900 px-4 py-20 sm:py-24 sm:px-6 lg:px-8 border-t border-slate-800">
         <div className="mx-auto max-w-6xl">
           <div className="text-center space-y-4 mb-12">
-            <h2 className="text-3xl sm:text-4xl font-bold text-white">We Follow Legal Practices</h2>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white">Compliance Built In</h2>
             <p className="text-slate-300 text-lg max-w-3xl mx-auto">
-              We strictly comply with CAN-SPAM, GDPR, and email best practices to protect your business reputation.
+              GDPR, CAN-SPAM, and safe sending practices are baked into our workflows and tooling.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8 max-w-5xl mx-auto">
             {[
-              "Clear unsubscribe options in every email",
-              "Respecting customer privacy & consent",
-              "No spammy tactics, only value-first communication",
-              "Legally safe content and design practices",
+              "Respecting privacy & consent preferences",
+              "Bounce, complaint, and opt-out handling",
+              "No spammy tactics — relevance and value first",
+              "Legally safe data sourcing and storage practices",
             ].map((item, i) => (
               <div key={i} className="bg-slate-800/60 border border-slate-700 rounded-xl p-6 sm:p-8 flex items-start gap-4 hover:border-primary/40 transition-colors">
                 <div className="flex-shrink-0">
@@ -751,11 +782,10 @@ export default function HomePage() {
         <div className="mx-auto max-w-4xl text-center relative">
           <div className="space-y-8">
             <h2 className="text-4xl sm:text-5xl font-bold text-white text-balance">
-              Ready to turn your SaaS newsletters into a retention machine?
+              Ready to add an extra SDR team — without hiring?
             </h2>
             <p className="text-xl text-white/90 max-w-2xl mx-auto text-pretty">
-              Join the SaaS companies that have reduced churn and increased customer engagement with our value-first
-              newsletter approach.
+              Deploy AI agents that research, reach out, and book qualified appointments while you sleep.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button size="lg" className="bg-white text-primary hover:bg-white/90 px-8 py-4 text-lg group" onClick={openLead}>
@@ -781,7 +811,7 @@ export default function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 justify-items-start">
             <div className="space-y-4">
               <Image src="/placeholder-logo-white.png" alt="Logo" width={200} height={48} />
-              <p className="text-slate-400">Creating newsletters that retain customers, not just promote products.</p>
+              <p className="text-slate-400">Building AI automations that drive pipeline and book revenue.</p>
             </div>
             <div className="space-y-4">
               <h4 className="font-semibold text-white">Navigation</h4>

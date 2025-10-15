@@ -4,26 +4,26 @@ export function BenefitsGrid() {
   const benefits = [
     {
       icon: Shield,
-      title: "Increase Retention",
-      description: "Reduce churn and increase conversions with value-first content that keeps customers engaged",
+      title: "Safe Deliverability",
+      description: "Domain warmup, inbox rotation, and throttled sending keep you out of spam.",
       color: "text-orange-600",
     },
     {
       icon: Award,
-      title: "Build Credibility",
-      description: "Establish trust and authority in your product through expert insights",
+      title: "Higher Reply Quality",
+      description: "Account-level research and personalization that earns positive responses.",
       color: "text-orange-600",
     },
     {
       icon: Zap,
-      title: "Consistent Engagement",
-      description: "Create regular touchpoints with minimal effort from your team",
+      title: "Booked Appointments",
+      description: "Inbound AI phone agent qualifies and schedules meetings automatically.",
       color: "text-orange-600",
     },
     {
       icon: Users,
-      title: "Thought Leadership",
-      description: "Position your SaaS as an industry leader and trusted advisor",
+      title: "Scalable Pipeline",
+      description: "Spin up more inboxes and segments without adding headcount.",
       color: "text-orange-600",
     },
   ]
@@ -31,9 +31,9 @@ export function BenefitsGrid() {
   return (
     <div className="bg-slate-900 p-12 rounded-2xl border border-slate-700 shadow-lg">
       <div className="text-center mb-12">
-        <h3 className="text-3xl font-bold text-white mb-4">Why Work With Us?</h3>
+        <h3 className="text-3xl font-bold text-white mb-4">Why Choose Our AI Systems?</h3>
         <p className="text-slate-300 text-lg max-w-2xl mx-auto">
-          Transform your customer relationships with strategic newsletter content
+          Build a predictable flow of qualified meetings with human-in-the-loop automations
         </p>
       </div>
 

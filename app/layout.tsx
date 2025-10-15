@@ -5,8 +5,8 @@ import { Analytics } from '@vercel/analytics/next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'ChurnMinus',
-  description: 'Newsletters for SaaS Founders',
+  title: 'ChurnMinus — AI Automations for Outbound Growth',
+  description: 'AI lead generation, email outreach, and inbound AI phone agents that qualify and book appointments.',
   generator: 'v0.app',
 }
 

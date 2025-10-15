@@ -50,7 +50,18 @@ export async function POST(request: Request) {
     const normalizeService = (val: any) => {
       if (!val) return null
       const v = String(val)
-      return ["content", "design", "crm"].includes(v) ? v : null
+      // Accept new AI automation services and legacy values for backward compatibility
+      const allowed = [
+        "leadgen",
+        "outreach",
+        "inbound-agent",
+        "full-funnel",
+        // legacy
+        "content",
+        "design",
+        "crm",
+      ]
+      return allowed.includes(v) ? v : null
     }
 
     const { data, error } = await supabase.from("leads").insert([
